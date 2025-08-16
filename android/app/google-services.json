@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504331264262",
+    "project_id": "e-book-store-ac8fc",
+    "storage_bucket": "e-book-store-ac8fc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504331264262:android:d713855eb5bc14be347e87",
+        "android_client_info": {
+          "package_name": "com.example.e_book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyc48IaFt4nbOG-MwrHwm2Sph5FTBauZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
